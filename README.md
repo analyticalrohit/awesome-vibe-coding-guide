@@ -126,6 +126,8 @@ Keep thinking, be curious, and use AI to increase your coding speed and deepen y
 9. [v0](https://v0.dev)
 10. [Tempo Labs](https://tempolabs.ai)
 
+> For a broader side-by-side directory of 35 AI IDEs, terminal coding agents, and code review tools, see [CodeAI.sh](https://codeai.sh/).
+
 
 ## Contributing
 
