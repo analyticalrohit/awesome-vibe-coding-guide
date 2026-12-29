@@ -125,6 +125,7 @@ Keep thinking, be curious, and use AI to increase your coding speed and deepen y
 8. [Bolt](https://bolt.new)
 9. [v0](https://v0.dev)
 10. [Tempo Labs](https://tempolabs.ai)
+11. [Alook — Running Claude Code & Codex on the Same Team](https://alook.ai/blog/claude-code-and-codex-same-team) — Open-source team chat workspace & workflow guide for coordinating Claude Code, Codex, and OpenCode together.
 
 
 ## Contributing
